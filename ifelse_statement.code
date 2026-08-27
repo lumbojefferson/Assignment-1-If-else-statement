@@ -1,7 +1,9 @@
 <?php
-$number = 10;
+$isLoggedIn = true;
 
-if ($number > 0) {
-    echo "The number is positive.";
+if ($isLoggedIn) {
+    echo "Welcome to your account!";
+} else {
+    echo "Please log in first.";
 }
 ?>
